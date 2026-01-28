@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "name": "John",
+    "email": "john@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "Jane",
+    "email": "jane@gmail.com"
+  },
+  {
+    "id": 3,
+    "name": "Mike"
+  },
+  {
+    "id": 4,
+    "name": "Daniyal"
+  },
+  {
+    "id": 5,
+    "name": "Abdullah"
+  },
+  {
+    "id": 6,
+    "name": "Maaz"
+  },
+  {
+    "id": 7,
+    "name": "Hasan"
+  },
+  {
+    "id": 8,
+    "name": "Abdullah"
+  }
+]
